@@ -13,7 +13,7 @@
 
 📌 Featured Projects
 
-• Scholarship Prediction
+• Scholarship Prediction.  
 
 • AI Fitness Assistance
 
