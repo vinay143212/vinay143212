@@ -19,7 +19,7 @@
 
 • Student Management System
 
-• ML Classification Projects
+• ML Classification Projects. 
    
 
   
